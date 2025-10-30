@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP8266 4-Relay Controller</title>
+    <link rel="stylesheet" href="style.css"> <!-- We'll add this in Step 2 -->
+</head>
+<body>
+    <div class="container">
+        <h1>Cooler At Nour Home</h1>
+        
+        <div class="config">
+            <label for="ipInput">Module IP Address:</label>
+            <input type="text" id="ipInput" placeholder="e.g., 192.168.0.100" value="192.168.0.100">
+            <button id="connectBtn">Connect</button>
+            <div id="status">Disconnected</div>
+        </div>
+
+        <div class="relays">
+            <div class="relay">
+                <h3>Relay 1</h3>
+                <button id="relay1" class="toggle-btn off">OFF</button>
+            </div>
+            <div class="relay">
+                <h3>Relay 2</h3>
+                <button id="relay2" class="toggle-btn off">OFF</button>
+            </div>
+            <div class="relay">
+                <h3>Relay 3</h3>
+                <button id="relay3" class="toggle-btn off">OFF</button>
+            </div>
+            <div class="relay">
+                <h3>Relay 4</h3>
+                <button id="relay4" class="toggle-btn off">OFF</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script> <!-- We'll add this in Step 3 -->
+</body>
+</html>
